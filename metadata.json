@@ -1,0 +1,5 @@
+{
+  "name": "DiffView - Image Comparison Tool",
+  "description": "A professional-grade image comparison tool. Upload two local images to compare them with an interactive slider. Includes optional AI analysis to describe differences.",
+  "requestFramePermissions": []
+}
